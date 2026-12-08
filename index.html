@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Know The Color</title>
+<style>
+    *{
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        
+    }
+    body{
+        display: flex;
+        flex-direction: column;
+        /* gap: 50px; */
+        /* justify-content: center; */
+        align-items: center;
+        min-height: 100vh;
+        /* place-items: center; */
+        margin : 0;
+        
+    }
+    #div{
+        width: 200px;
+        height : 200px;
+        display: grid;
+        place-items: center;
+        border: 1px solid #000000;
+        margin :0 ;
+        border-radius: 20px;
+        margin: auto;
+    }
+    input{
+        height : 40px;
+        border:  0.5px solid gray; outline : none;
+        /* background-color: #d1fae5; */
+        padding: 5px;
+        border-radius: 5px;
+    }
+</style>
+</head>
+<body >
+    <h1>Know the Color</h1>
+    <div id="div">
+        <input id="colorInput" type="text" placeholder="Enter a color or a hexcode" autofocus autocomplete="on"/>
+    </div>
+    
+
+<script>
+    const colorInput = document.getElementById("colorInput");
+    const div = document.getElementById("div");
+    colorInput.addEventListener("input",()=>{
+        div.style.backgroundColor = colorInput.value;
+    })
+</script>
+</body>
+</html>
